@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Mary Grace Jackson">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customize your legislative updates with CivicTrack.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="traveler.css">
+    <title>CivicTrack | Stay Connected</title>
+</head>
+<body>
+    <header style="text-align: center;">
+        <h1>CivicTrack</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="billsthatpassed.html">Bills That Passed</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="index.html#session">Session Info</a></li>
+            <li class="active"><a href="subscribe.html">Stay Connected</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Stay Connected</h1>
+        <p>Customize your legislative updates and follow the issues that matter to you.</p>
+
+        <form method="get" class="myform" action="thanks.html">
+
+            <fieldset>
+                <legend>Contact Information</legend>
+
+                <label>Full Name*
+                    <input type="text" name="fullname" required>
+                </label>
+
+                <label>Email Address*
+                    <input type="email" name="email" required>
+                </label>
+
+                <label>Phone Number*
+                    <input type="tel" name="phone" placeholder="801-555-0100" required>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Legislative Interests</legend>
+
+                <label><input type="checkbox" name="education" value="chosen"> Education</label>
+                <label><input type="checkbox" name="healthcare" value="chosen"> Healthcare</label>
+                <label><input type="checkbox" name="housing" value="chosen"> Housing</label>
+                <label><input type="checkbox" name="technology" value="chosen"> Technology and Privacy</label>
+                <label><input type="checkbox" name="environment" value="chosen"> Environment</label>
+                <label><input type="checkbox" name="transportation" value="chosen"> Transportation</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Update Preferences</legend>
+
+                <label><input type="radio" name="frequency" value="daily"> Daily</label>
+                <label><input type="radio" name="frequency" value="weekly"> Weekly</label>
+                <label><input type="radio" name="frequency" value="monthly"> Monthly</label>
+
+                <label>County of Residence
+                    <select name="county">
+                        <option value="none">Please Select</option>
+                        <option value="utah">Utah County</option>
+                        <option value="saltlake">Salt Lake County</option>
+                        <option value="davis">Davis County</option>
+                        <option value="weber">Weber County</option>
+                        <option value="washington">Washington County</option>
+                        <option value="other">Other</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <label>Additional Comments
+                <textarea name="comments" placeholder="What legislative issues would you like to follow?"></textarea>
+            </label>
+
+            <input type="submit" value="Submit Preferences">
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CivicTrack | Built for Utah voters</p>
+    </footer>
+</body>
+</html>
